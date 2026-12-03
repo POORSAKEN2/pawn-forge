@@ -2,10 +2,10 @@
 name: pawn-textdraw
 description: Convert raw TextDraw editor exports (Zamaroht/iTD/nTD TextDrawCreate and CreatePlayerTextDraw) into a clean, leak-free Pawn module with arrays, named indices, and Create/Destroy/Show/Hide helpers, then compile it. Use when given TextDraw exports or asked to refactor or build a TextDraw HUD/UI.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP tools and pawncc.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP tools and pawncc.
 ---
 
 # TextDraw export to module

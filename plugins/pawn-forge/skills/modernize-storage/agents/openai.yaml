@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Modernize Storage"
+  short_description: "Migrate dini/y_ini files to SQLite or MySQL R41 with bcrypt"
+  default_prompt: "Use $modernize-storage to replace file storage with SQLite or MySQL."

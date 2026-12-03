@@ -2,10 +2,10 @@
 name: audit
 description: Security, stability, anti-cheat, and modernisation audit of a SA-MP or open.mp Pawn codebase (buffer overflows, SQL injection, weak hashing, input/combat/RCON exploits, leaks, legacy libraries, invalid game IDs). Use when asked to audit, review, harden, or assess a gamemode or filterscript.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP static analysis.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP static analysis.
 argument-hint: "[path]"
 ---
 

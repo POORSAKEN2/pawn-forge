@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn TextDraw"
+  short_description: "Convert TextDraw exports into clean, leak-free Pawn modules"
+  default_prompt: "Use $pawn-textdraw to convert this TextDraw export into a module."

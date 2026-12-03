@@ -2,10 +2,10 @@
 name: pawn-migrate-openmp
 description: Migrate a SA-MP 0.3.7 gamemode or filterscript to open.mp (includes, renamed/deprecated natives, tagged constants, callback headers, plugins to components) and compile clean against open.mp includes. Use when asked to port, upgrade, or convert a SA-MP script or server to open.mp.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP migration and compiler tools.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP migration and compiler tools.
 ---
 
 # Migrate to open.mp

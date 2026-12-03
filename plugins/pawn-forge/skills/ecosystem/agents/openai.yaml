@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Ecosystem"
+  short_description: "Patterns for Pawn.RakNet, YSI 5, Streamer & ColAndreas"
+  default_prompt: "Use $ecosystem to integrate SA-MP or open.mp libraries safely."

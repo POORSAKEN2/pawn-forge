@@ -2,10 +2,10 @@
 name: pawn-anticheat
 description: Server-authoritative anti-cheat and security hardening for SA-MP 0.3.7 and open.mp Pawn servers, covering shadow cash/weapons/health, vehicle-entry weapon exceptions, GetTickCount() movement and teleport grace windows, NaN/distance/rapid-fire combat checks, dialog and RCON exploit guards, delayed Kick/Ban, Pawn.RakNet BitStream validation, and Nex-AC integration. Use when building, hardening, or auditing anti-cheat, combat, movement, dialog, or RakNet packet/RPC validation in Pawn.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 ---
 
 # Anti-Cheat & Security in Modern Pawn

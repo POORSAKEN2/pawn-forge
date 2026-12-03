@@ -2,10 +2,10 @@
 name: pawn-build
 description: Compile a Pawn (.pwn/.inc) gamemode, filterscript, or include with pawncc and fix every error and warning until the build is clean. Use when asked to build, compile, or fix compiler errors or warnings in SA-MP 0.3.7 or open.mp code.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 ---
 
 # Build until clean

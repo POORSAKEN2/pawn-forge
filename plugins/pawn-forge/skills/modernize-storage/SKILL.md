@@ -2,10 +2,10 @@
 name: modernize-storage
 description: Replace dini, dfile, dudb, DOF2, or y_ini file storage in a Pawn gamemode with SQLite or MySQL R41 (schema design, escaped/threaded data access, one-time migration, bcrypt password re-hashing). Use when moving accounts or saves off .ini files, adding a database, or fixing file-based storage.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and compiler tools.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and compiler tools.
 argument-hint: "[sqlite|mysql]"
 ---
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Debug Crash"
+  short_description: "Diagnose SA-MP & open.mp crash logs down to source lines"
+  default_prompt: "Use $pawn-debug-crash to analyze this server log and fix the crash."

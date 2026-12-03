@@ -1,0 +1,47 @@
+{
+  "name": "pawn-forge",
+  "version": "0.1.0",
+  "description": "Turns Codex into a SA-MP 0.3.7 and open.mp Pawn engineer with real pawncc compilation, 37-rule static analysis, CrashDetect log triage, verified game IDs and API signatures, SA-MP to open.mp migration, TextDraw scaffolding, and headless y_testing runs.",
+  "author": {
+    "name": "POORSAKEN2",
+    "url": "https://github.com/POORSAKEN2"
+  },
+  "homepage": "https://github.com/POORSAKEN2/pawn-forge",
+  "repository": "https://github.com/POORSAKEN2/pawn-forge",
+  "license": "MIT",
+  "keywords": [
+    "pawn",
+    "sa-mp",
+    "samp",
+    "open.mp",
+    "openmp",
+    "gta",
+    "ysi",
+    "streamer",
+    "mysql",
+    "sscanf",
+    "crashdetect",
+    "game-server"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Pawn Forge",
+    "shortDescription": "Compile, lint, debug, and engineer SA-MP & open.mp Pawn servers",
+    "longDescription": "SA-MP 0.3.7 and open.mp Pawn engineering suite featuring real pawncc compilation in the loop, 37-rule static analysis, CrashDetect log triage, verified vehicle/skin/weapon/interior/animation IDs, exact native and callback signatures, SA-MP to open.mp migration, TextDraw scaffolding, and headless y_testing runs.",
+    "developerName": "POORSAKEN2",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/POORSAKEN2/pawn-forge",
+    "defaultPrompt": [
+      "Compile gamemodes/main.pwn and fix any build errors",
+      "Audit my Pawn gamemode for security, leaks, and anti-cheat issues",
+      "Look up the NRG-500 vehicle ID and Streamer object native signatures"
+    ],
+    "brandColor": "#E07A2F"
+  }
+}

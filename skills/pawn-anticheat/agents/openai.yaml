@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Anti-Cheat"
+  short_description: "Server-authoritative Pawn anti-cheat & RakNet hardening"
+  default_prompt: "Use $pawn-anticheat to harden combat, movement, or RakNet checks."

@@ -26,11 +26,12 @@ def _find_server_dir() -> Path | None:
     for base in candidates:
         if (base / "pawnforge" / "cli.py").is_file():
             return base
-    claude_plugins = home / ".claude" / "plugins"
-    if claude_plugins.is_dir():
-        for cli_file in claude_plugins.rglob("cli.py"):
-            if cli_file.parent.name == "pawnforge" and cli_file.is_file():
-                return cli_file.parent.parent
+    codex_home = Path(os.environ["CODEX_HOME"]) if os.environ.get("CODEX_HOME") else home / ".codex"
+    for plugin_root in (home / ".claude" / "plugins", codex_home / "plugins"):
+        if plugin_root.is_dir():
+            for cli_file in plugin_root.rglob("cli.py"):
+                if cli_file.parent.name == "pawnforge" and cli_file.is_file():
+                    return cli_file.parent.parent
     return None
 
 
