@@ -125,9 +125,9 @@ def _build_expected_plugin_tree(exec_bytes: bytes) -> dict[Path, bytes]:
                 expected[dst_file] = _transform_skill_md(skill_text, dst_name).encode("utf-8")
             elif rel.as_posix() == "scripts/pawnforge_exec.py":
                 expected[dst_file] = exec_bytes
-            elif src_file.suffix == ".md":
-                md_text = src_file.read_text(encoding="utf-8").replace("\r\n", "\n")
-                expected[dst_file] = _rewrite_cross_refs(md_text).encode("utf-8")
+            elif src_file.suffix in {".md", ".yaml", ".yml"}:
+                text = src_file.read_text(encoding="utf-8").replace("\r\n", "\n")
+                expected[dst_file] = _rewrite_cross_refs(text).encode("utf-8")
             else:
                 expected[dst_file] = _read_normalized_bytes(src_file)
 

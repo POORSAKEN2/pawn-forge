@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "pawn-forge": {
+      "command": "python3",
+      "args": ["./server/pawn_mcp.py"],
+      "cwd": ".",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  }
+}

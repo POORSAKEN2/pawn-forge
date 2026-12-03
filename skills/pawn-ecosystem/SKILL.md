@@ -2,10 +2,10 @@
 name: pawn-ecosystem
 description: Deep integration patterns for major SA-MP 0.3.7 and open.mp Pawn libraries: Pawn.RakNet BitStreams and packet/RPC hooks, YSI 5 modules (y_inline, y_dialog, y_va, y_bits, y_groups, y_master), Incognito's Streamer tuning/shapes/attachments, ColAndreas & MapAndreas physics/raycasting, samp-bcrypt vs bcrypt-samp, Pawn.CMD vs YCMD vs I-ZCMD, advanced sscanf2 specifiers, easyDialog, and mSelection. Use when integrating, configuring, or debugging third-party Pawn plugins, components, or YSI 5 subsystems.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 ---
 
 # SA-MP & open.mp Include Ecosystems

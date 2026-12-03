@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Migrate to open.mp"
+  short_description: "Migrate SA-MP 0.3.7 scripts cleanly to open.mp"
+  default_prompt: "Use $migrate-openmp to port this SA-MP script to open.mp."

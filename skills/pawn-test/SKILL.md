@@ -2,10 +2,10 @@
 name: pawn-test
 description: Write and run headless tests for Pawn code on a local open.mp server using YSI y_testing unit tests (@test + ASSERT_*) and boot smoke tests that catch runtime errors. Use when asked to test, verify gameplay behaviour, add unit tests, or check that a gamemode boots cleanly.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP tools, pawncc, and a local open.mp server binary.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP tools, pawncc, and a local open.mp server binary.
 ---
 
 # Headless tests on open.mp

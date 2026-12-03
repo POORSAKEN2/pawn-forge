@@ -229,6 +229,18 @@ class CliTest(unittest.TestCase):
             self.assertEqual(r_plugin_dir.returncode, 0, r_plugin_dir.stdout + r_plugin_dir.stderr)
             self.assertEqual(json.loads(r_plugin_dir.stdout)["results"][0]["id"], 411)
 
+            # 5. Standalone skill resolves server/ from $CODEX_HOME/plugins cache.
+            codex_home = tmp / "codex_home"
+            cached_server = codex_home / "plugins" / "cache" / "pawn-forge" / "pawn-forge" / "0.1.0" / "server"
+            shutil.copytree(PLUGIN / "server", cached_server)
+            env_codex = dict(env_missing, CODEX_HOME=str(codex_home))
+            r_codex = subprocess.run(
+                [sys.executable, "-S", str(standalone), "lookup", "vehicle", "infernus", "--json"],
+                cwd=tmp, capture_output=True, text=True, timeout=60, env=env_codex,
+            )
+            self.assertEqual(r_codex.returncode, 0, r_codex.stdout + r_codex.stderr)
+            self.assertEqual(json.loads(r_codex.stdout)["results"][0]["id"], 411)
+
     def test_compile_text_mode_prints_failure_diagnostics(self):
         fail_res = {
             "ok": False,

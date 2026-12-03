@@ -1,0 +1,20 @@
+{
+  "name": "pawn-forge",
+  "interface": {
+    "displayName": "Pawn Forge"
+  },
+  "plugins": [
+    {
+      "name": "pawn-forge",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pawn-forge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

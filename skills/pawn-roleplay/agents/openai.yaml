@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Roleplay"
+  short_description: "Production-safe RP accounts, inventory, vehicles & economy"
+  default_prompt: "Use $pawn-roleplay to design or build a roleplay Pawn system."

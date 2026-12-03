@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Test"
+  short_description: "Write and run headless YSI y_testing suites on open.mp"
+  default_prompt: "Use $test to write and run headless open.mp tests."

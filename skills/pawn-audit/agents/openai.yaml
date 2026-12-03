@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Audit"
+  short_description: "Security, anti-cheat, and stability audit for Pawn code"
+  default_prompt: "Use $pawn-audit to audit this Pawn codebase for security and stability."

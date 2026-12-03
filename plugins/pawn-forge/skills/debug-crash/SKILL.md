@@ -2,10 +2,10 @@
 name: debug-crash
 description: Diagnose SA-MP and open.mp server crashes and runtime errors from server_log.txt, log.txt, or pasted CrashDetect output (out-of-bounds, stack/heap collision, missing natives, plugin crashes, long callbacks) down to source lines and fixes. Use when the server crashes or logs Run time error, AMX backtrace, or Function not registered.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP log analysis and compiler verification.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP log analysis and compiler verification.
 argument-hint: "[log path]"
 ---
 

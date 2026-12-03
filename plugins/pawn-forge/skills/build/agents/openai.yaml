@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Build"
+  short_description: "Compile Pawn scripts with pawncc until the build is clean"
+  default_prompt: "Use $build to compile my Pawn script and fix errors."

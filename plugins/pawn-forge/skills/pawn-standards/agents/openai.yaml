@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pawn Standards"
+  short_description: "Modern safe Pawn coding standards for SA-MP & open.mp"
+  default_prompt: "Use $pawn-standards to review or write modern, safe Pawn code."

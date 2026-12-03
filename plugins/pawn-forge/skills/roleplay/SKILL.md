@@ -2,10 +2,10 @@
 name: roleplay
 description: Architecture and production-safe Pawn patterns for SA-MP 0.3.7 and open.mp roleplay servers, covering multi-character accounts, bcrypt authentication, atomic inventory/item systems, persistent vehicles and properties, factions, overflow-safe economy, and 144-char proximity chat. Use when designing, building, refactoring, or auditing roleplay gamemode systems.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 argument-hint: "[system or file]"
 ---
 

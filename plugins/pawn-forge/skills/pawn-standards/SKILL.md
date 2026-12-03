@@ -2,10 +2,10 @@
 name: pawn-standards
 description: Modern, safe Pawn for SA-MP 0.3.7 and open.mp game servers, including YSI, Streamer, MySQL R41, sscanf, Pawn.CMD, Pawn.RakNet, samp-bcrypt, and ColAndreas. Use when writing, reviewing, refactoring, or explaining Pawn (.pwn/.inc) gamemodes, filterscripts, or includes.
 license: MIT
-compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 metadata:
   author: POORSAKEN2
   version: "0.2.0"
+  compatibility: Optional Python 3.8+ for pawnforge CLI / MCP verification and pawncc 3.10.x compiler.
 when_to_use: Any task touching .pwn or .inc files, SA-MP/open.mp scripting questions, "write a command/system/gamemode", reviewing Pawn snippets, choosing Pawn libraries.
 paths: "**/*.pwn, **/*.inc, **/pawn.json"
 user-invocable: false
